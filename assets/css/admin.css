@@ -1,0 +1,126 @@
+/**
+ * Size Matrix Admin Styles
+ */
+
+/* Tiers Manager */
+.smx-tiers-manager {
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.smx-sku-group {
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.smx-sku-group:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.smx-sku-name {
+    font-size: 15px !important;
+}
+
+.smx-tiers-list {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.smx-tier-row {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+}
+
+.smx-tier-row input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+.smx-tier-row input:focus {
+    border-color: #2271b1;
+    outline: none;
+    box-shadow: 0 0 0 1px #2271b1;
+}
+
+.smx-remove-sku:hover {
+    background: #b32d2e !important;
+}
+
+.smx-remove-tier {
+    background: #f0f0f1;
+    border: 1px solid #ddd;
+}
+
+.smx-remove-tier:hover {
+    background: #dc3232;
+    border-color: #dc3232;
+    color: white;
+}
+
+.smx-remove-tier:hover .dashicons {
+    color: white;
+}
+
+.smx-add-tier,
+.smx-add-sku {
+    background: #2271b1;
+    color: white;
+    border-color: #2271b1;
+}
+
+.smx-add-tier:hover,
+.smx-add-sku:hover {
+    background: #135e96;
+    border-color: #135e96;
+    color: white;
+}
+
+/* Empty state */
+.smx-tiers-container:empty::before {
+    content: 'No SKUs configured yet. Click "Add SKU" to get started.';
+    display: block;
+    padding: 40px;
+    text-align: center;
+    color: #666;
+    background: #f9f9f9;
+    border: 2px dashed #ddd;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* Settings page improvements */
+.woocommerce_page_wc-settings table.form-table th {
+    width: 250px;
+    padding: 20px 10px 20px 0;
+}
+
+.woocommerce_page_wc-settings table.form-table td {
+    padding: 20px 10px;
+}
+
+/* Enhanced descriptions */
+.woocommerce_page_wc-settings .description {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Tooltips */
+.woocommerce-help-tip {
+    color: #666;
+}
+
+/* Success/Error messages */
+#message.updated,
+#message.error {
+    margin: 20px 0;
+}
